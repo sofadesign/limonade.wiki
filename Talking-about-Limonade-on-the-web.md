@@ -1,8 +1,6 @@
 # Talking about Limonade on the web...
 
-Here some links about Limonade
-
-If you write an article, an application using Limonade, some tips... just add a link in this page.
+If you wrote an article, an application using Limonade, some tips... just add a link in this page.
 
   * [PHP Builder | Building Web Apps with the Limonade PHP Framework](http://www.phpbuilder.com/columns/limonade-php-framework/Jason_Gilmore05032011.php3)
   * [Linux Magazine | Micro-Frameworks: Big Things in Small Packages](http://www.linux-mag.com/id/7324)
