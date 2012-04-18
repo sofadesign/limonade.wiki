@@ -18,7 +18,7 @@
   * [Flash features](http://gist.github.com/162680)
   * [Url rewriting](http://gist.github.com/162706)
 
-## Websites aerated with Limonade
+## Websites created with Limonade
 
   * [Vincent Hélye's portfolio](http://www.vincent-helye.com/) ([sources](http://github.com/sofadesign/vincent-helye.com))
   * [Hôtel Alliey](http://www.alliey.com/)
