@@ -3,7 +3,7 @@
 ## Applications examples
 
   * A [Classical blog example](http://github.com/sofadesign/limonade-blog-example) with [pdo](http://www.php.net/manual/en/book.pdo.php)
-  * [Wikir](http://www.limonade-php.net/wikir/), a simple text file-based wiki example, by Fabrice Luraine and Mathias Standaert: [sources](http://github.com/organicweb/limonade-wiki-example/) | [demo](http://www.limonade-php.net/wikir/)
+  * [Wikir](https://github.com/sofadesign/limonade-wiki-example), a simple text file-based wiki example, by Fabrice Luraine and Mathias Standaert.
   * [RAC](http://github.com/tnc/rac) is an administration console for [RabbitMQ](http://www.rabbitmq.com/), by Alvaro Videla and Neil Fang. It is written in PHP and uses the [PHP Erlang Bridge Extension](http://code.google.com/p/mypeb/) to communicate with [RabbitMQ](http://www.rabbitmq.com/).
   * [FileZ](http://gpl.univ-avignon.fr/filez/), an application for sharing files online.
   * [Vincent Hélye's portfolio](http://www.vincent-helye.com/): a real world application [fully available at github](http://github.com/sofadesign/vincent-helye.com)
